@@ -40,8 +40,9 @@ The fourth preview of DISMTools 0.9 is now available, with new features and enha
   <img src="https://github.com/user-attachments/assets/8624d47a-9bc4-43a4-aa17-b0695a546d65"/>
 </p>
 
-> [!NOTE]
-> Some configurations from NTLite presets (component removal and tweaks) are not yet supported. If you would like to add support for these features, why not chip in?
+!!! note
+
+  Some configurations from NTLite presets (component removal and tweaks) are not yet supported. If you would like to add support for these features, why not chip in?
 
 - The Driver Pack Creator has been updated with several improvements:
   - Support for Dell and Lenovo model catalogs has been added
