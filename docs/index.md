@@ -1,13 +1,9 @@
----
-glightbox: false
----
-
 # Where innovation and craftsmanship meet
 
 Welcome to the official **CodingWonders Software** website! Use the sections on the left to explore it, or one of the links below to learn about my software:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c45d7bc4-3aba-4af5-8e11-327a2038c6d1" />
+  <img class="off-glb" src="https://github.com/user-attachments/assets/c45d7bc4-3aba-4af5-8e11-327a2038c6d1" />
 </p>
 
 ## My Software

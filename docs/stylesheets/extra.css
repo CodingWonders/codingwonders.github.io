@@ -1,0 +1,5 @@
+/* Zensical always renders the repository box in the header, even without
+   repo_url; hide it so the search box sits at the right edge as before. */
+.md-header__source {
+  display: none;
+}

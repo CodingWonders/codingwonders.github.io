@@ -1,5 +1,6 @@
 site_name: CodingWonders Software
 site_url: https://codingwonders.github.io
+copyright: © 2022-2027. CodingWonders Software
 
 theme:
   name: material
@@ -63,6 +64,9 @@ plugins:
       rss_feed_enabled: true
       json_feed_enabled: true
       length: 2147483647
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
   - meta
