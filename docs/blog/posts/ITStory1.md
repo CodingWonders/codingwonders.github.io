@@ -123,7 +123,7 @@ After turning it back on, I was greeted with the GINA error again. When the GINA
 
 I exported the VM as a OVA file to put it on the final machine. It worked there as well. But, the story is well not over.
 
-**UPDATE FROM 12/22/2026:** the GINA error is a known issue in SP3, after some *unrelated* work yielded the GINA issue again \(https://legacyupdate.net/kb/article/329316/error-message-user-interface-failure-the-logon-user-interface-dll-msgina.dll-failed-to-load\). I could have fixed MPR, but SP4 it was. Either way, it works.
+**UPDATE FROM 12/22/2026:** the GINA error is a known issue in SP3, after some *unrelated* work yielded the GINA issue again ([KB329316](https://legacyupdate.net/kb/article/329316/error-message-user-interface-failure-the-logon-user-interface-dll-msgina.dll-failed-to-load)). I could have fixed MPR, but SP4 it was. Either way, it works.
 
 ## On-site
 
