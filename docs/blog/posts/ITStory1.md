@@ -51,8 +51,6 @@ The VM did boot up. Was it usable? **Hell no,** up to the point where it wouldn'
     <img src="https://codingwonders.github.io/pictures/ITStory1/GINA_ERROR.png">
 </p>
 
-*I couldn't replicate this error anymore, so assume this happened in Windows 2000 (even though this specific screenshot was clearly taken on XP). [Source](https://superuser.com/questions/928096/resetting-screen-setup-in-xp-msgina-dll-failed-to-load)*
-
 <p align="center">
     <img src="https://codingwonders.github.io/pictures/ITStory1/GINASimul.png">
 </p>
@@ -124,6 +122,8 @@ After turning it back on, I was greeted with the GINA error again. When the GINA
 *The updated GINA. Such a stupid bastard this little component was.*
 
 I exported the VM as a OVA file to put it on the final machine. It worked there as well. But, the story is well not over.
+
+**UPDATE FROM 12/22/2026:** the GINA error is a known issue in SP3, after some *unrelated* work yielded the GINA issue again (https://legacyupdate.net/kb/article/329316/error-message-user-interface-failure-the-logon-user-interface-dll-msgina.dll-failed-to-load). I could have fixed MPR, but SP4 it was. Either way, it works.
 
 ## On-site
 
